@@ -1,0 +1,692 @@
+/* FONTS */
+@font-face {
+    font-family: "oswaldRegular";
+    src: url(fonts/oswald.regular.ttf);
+}
+
+.oswald.regular.ttf {
+    font-family: "OswaldRegular", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "oswaldLight";
+    src: url(fonts/oswald.light.ttf);
+}
+
+.oswald.light.ttf {
+    font-family: "OswaldLight", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "oswaldBold";
+    src: url(fonts/oswald.bold.ttf);
+}
+
+.oswald.bold.ttf {
+    font-family: "OswaldBold", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* TEXT */
+
+a {
+    font-family: "oswaldBold";
+    color: #5f135b;
+    font-size: 2rem;
+}
+
+h1 {
+    font-family: "oswaldBold";
+    font-family: "oswaldBold";
+    color: #5f135b;
+    font-size: 4rem;
+}
+
+h2 {
+    font-family: "oswaldRegular";
+    color: #165688;
+    letter-spacing: 0.075em;
+}
+
+h3 {
+    font-family: "oswaldRegular";
+    color: #527044;
+    letter-spacing: 0.075em;
+}
+
+h4 {
+    font-family: "oswaldRegular";
+    color: #165688;
+    letter-spacing: 0.099em;
+}
+
+p {
+    font-family: 'OswaldLight';
+}
+
+/* GENERAL FOR PAGE */
+
+body {
+    background-color: rgb(250, 249, 239);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.page-container {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+.header {
+    background-color: #92d872;
+    text-align: center;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #77b05c;
+    border-width: 0.4rem;
+}
+
+.headerReference {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #92d872;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #77b05c;
+    border-width: 0.4rem;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+
+
+/* GENERAL FOR PAGE */
+
+.page-content {
+    background-color: antiquewhite;
+    padding: 2%;
+    flex: 1;
+}
+
+/* REFERENCES */
+
+.references a {
+    font-size: small;
+    color: #165688;
+}
+
+/* INTRO SECTION */
+
+.intro {
+    background-color: #E07C8E;
+    border-radius: 8px;
+    padding: 2%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 2%;
+}
+
+.introPic {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro img {
+    width: 100%;
+}
+
+.introSection {
+    background-color: #a0c0d8;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #68a4d1;
+    border-width: 0.4rem;
+    padding: 2%;
+    width: 75%;
+    font-size: 1.3rem;
+    position: relative;
+}
+
+.introPaper {
+    position: absolute;
+    inset: 0;
+    background: #f8ead7;
+    transform: rotate(4deg);
+    z-index: 0;
+    height: 95%;
+}
+
+.introTitle {
+    text-align: center;
+}
+
+.introText {
+    position: relative;
+    z-index: 1;
+}
+
+/* BACKGROUND SECTION */
+
+.backgroundSection {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.backgroundBox {
+    background-color: rgb(182, 135, 226);
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #68a4d1;
+    border-width: 0.4rem;
+    margin-bottom: 2%;
+    padding: 1%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30%;
+}
+
+#backgroundBox2 {
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+/* WHAT PART OF THE ASSIGNMENT */
+
+.case {
+    background-color: #faef74;
+    padding: 2%;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #86c36b;
+    border-width: 0.4rem;
+    margin-bottom: 2%;
+}
+
+.caseTitle {
+    text-align: center;
+}
+
+/* PROCESS AND METHODS */
+.process {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.processLeft {
+    background-color: #a4b4f7;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #dbcf45;
+    border-width: 0.4rem;
+    padding: 2%;
+}
+
+.processRight {
+    background-color: #E07C8E;
+    border-style: solid;
+    border-color: #80c9a7;
+    border-width: 0.4rem;
+    border-radius: 8px;
+    padding: 2%;
+}
+
+.processItem {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 2rem;
+}
+
+.processItem img {
+    border-radius: 8px;
+    align-self: center;
+}
+
+
+
+.problem {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.problem img {
+    width: 100%;
+}
+
+.konceptuellLofi {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+}
+
+.konceptuell img {
+    width: 100%;
+}
+
+.lofi img {
+    width: 30%;
+}
+
+#lofiimg {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.verticalMockup {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+}
+
+.vertikal {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.vertikal p {
+    width: 80%;
+}
+
+.mockup {
+    width: 100%;
+}
+
+.mockup img {
+    width: 100%;
+}
+
+.medel img {
+    width: 100%;
+}
+
+.abHifi {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 2rem;
+}
+
+.hifi img {
+    width: 100%;
+}
+
+.slut {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 1rem;
+}
+
+/* ROLES AND CONTRIBUTIONS */
+
+.role {
+    background-color: #fac268;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: rgb(182, 135, 226);
+    border-width: 0.4rem;
+    padding: 2%;
+    margin-bottom: 2%;
+}
+
+.roleTitle {
+    text-align: center;
+}
+
+/* REFLECTIONS AND NEW KNOWLEDGE */
+.thoughts {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2%;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.thoughtsItem {
+    background-color: #86c36b;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #E07C8E;
+    border-width: 0.4rem;
+    padding: 2%;
+}
+
+
+.thoughtsTitle {
+    text-align: center;
+}
+
+/* FINAL CONCLUSION */
+
+.conclusion {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.conclusionBox {
+    background-color: #a4b4f7;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #dbcf45;
+    border-width: 0.4rem;
+    padding: 2%;
+
+}
+
+.conclusionTitle {
+    text-align: center;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.galleryTitle {
+    text-align: center;
+}
+
+.galleryImages {
+    column-count: 4;
+    column-width: auto;
+    column-gap: 2rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.galleryBox {
+    box-sizing: border-box;
+    display: inline-flex;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 0 2rem;
+    break-inside: avoid;
+    vertical-align: top;
+    background-color: #E07C8E;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #68a4d1;
+    border-width: 0.4rem;
+    padding: max(2%, 0.75rem);
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
+.galleryImage img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.galleryText p {
+    margin-top: 0;
+}
+
+/*  PROTOTYPES */
+.prototypes {
+    text-align: center;
+}
+
+.prototypesLinks a {
+    font-size: 1.2rem;
+    font-family: 'montserrat', system-ui;
+}
+
+/* FOOTER */
+
+.footer {
+    background-color: #92d872;
+    text-align: center;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #77b05c;
+    border-width: 0.4rem;
+    padding-bottom: 1%;
+    /* background-color: rgb(198, 30, 210);
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    background-color: #92d872;
+    border-radius: 0;
+    border-style: solid;
+    border-color: #77b05c;
+    border-width: 0.4rem 0;
+    box-sizing: border-box;
+    align-items: center; */
+}
+
+/* IMAGE VIEWER */
+
+img {
+    cursor: zoom-in;
+}
+
+.image-viewer {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1rem 1rem;
+    background: rgba(0, 0, 0, 0.92);
+}
+
+.image-viewer[hidden] {
+    display: none;
+}
+
+.image-viewer__image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    cursor: default;
+}
+
+.image-viewer__close {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    border: 0;
+    padding: 0.25rem 0.75rem;
+    color: white;
+    background: transparent;
+    font: inherit;
+    font-size: 2.5rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.image-viewer__close:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 3px;
+}
+
+/* MEDIA QUERIES*/
+
+/* Ipad */
+@media (max-width: 1024px) {
+    .page-container {
+        width: 95%;
+    }
+
+    .galleryImages {
+        column-count: 3;
+    }
+
+    .processTextLeft {
+        width: 70%;
+    }
+
+    .processTextRight {
+        width: 70%;
+    }
+
+    .processItem {
+        margin-bottom: 2rem;
+    }
+}
+
+/* Phone */
+@media (max-width: 860px) {
+
+    .galleryImages {
+        column-count: 2;
+    }
+
+    h1 {
+        font-size: 1rem;
+    }
+
+    .intro {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 4%;
+    }
+
+    .introPic {
+        width: 100%;
+    }
+
+
+    .introSection {
+        width: auto;
+    }
+
+    .introPaper {
+        transform: rotate(1deg);
+        height: 98%;
+    }
+
+    .backgroundSection {
+        flex-direction: column;
+        margin-bottom: 4%;
+    }
+
+    .backgroundBox {
+        padding: 2%;
+        width: 90%;
+    }
+
+    #backgroundBox2 {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .case {
+        padding: 2%;
+        margin-bottom: 4%;
+    }
+
+    .problem {
+        flex-direction: column;
+    }
+
+    .konceptuellLofi {
+        flex-direction: column;
+    }
+
+    .vertikal {
+        flex-direction: column;
+    }
+
+    .verticalMockup {
+        flex-direction: column;
+    }
+
+    .vertikal img {
+        width: 100%;
+    }
+
+    .mockup {
+        width: 95%;
+    }
+
+    .mockup img {
+        width: 100%;
+    }
+
+    .mockup p {
+        width: 100%;
+    }
+
+    .abHifi {
+        flex-direction: column;
+    }
+
+    .ab img {
+        width: 100%;
+    }
+
+    .hifi img {
+        width: 100%;
+    }
+
+    .slut {
+        flex-direction: column;
+    }
+
+    .slut img {
+        width: 100%;
+    }
+
+    .role {
+        margin-bottom: 2rem;
+    }
+
+    .thoughts {
+        flex-direction: column;
+        margin-bottom: 2rem;
+    }
+
+    #reflections {
+        margin-right: 0;
+    }
+
+    #lessons {
+        margin-left: 0;
+        margin-top: 1rem;
+    }
+
+    .conclusion {
+        margin-bottom: 2rem;
+    }
+
+}
+
+@media (max-width: 560px) {
+    .galleryImages {
+        column-count: 1;
+    }
+}

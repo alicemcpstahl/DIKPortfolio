@@ -1,0 +1,186 @@
+/* .timeline {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.timelineBox {
+    background-color: rgb(182, 135, 226);
+    /* background-image: url(components/timeline1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; */
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #68a4d1;
+    border-width: 0.4rem;
+    /* margin: 1rem; */
+    margin-top: 2%;
+    margin-bottom: 2%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.timelineBox a {
+    font-family: 'OswaldLight';
+    text-decoration: none;
+    color: black;
+}
+
+.timelineBox a:hover {
+    color: rgb(17, 134, 101);
+}
+
+.timelineBoxTop {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.timelineBoxTop img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.timelineBoxBottom {
+    margin-top: 4%;
+}
+
+/* #timelineBox1 {
+    background-image: url(components/timeline1.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+} */
+
+#timelineBox2 {
+    /* background-image: url(components/timeline2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain; */
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+/* #timelineBox3 {
+    background-image: url(components/timeline3.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+} */
+
+.mainItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: #a0c0d8;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #68a4d1;
+    border-width: 0.4rem;
+    padding: 1rem;
+}
+
+.mainItemText {
+    /* width: 50%; */
+}
+
+.mainItemRight {
+    width: 50%;
+    margin-left: 2%;
+}
+
+/* .mainItemImage {
+    width: 50%;
+} */
+
+.mainItemImage img {
+    width: 100%;
+    float: right;
+    border-radius: 8px;
+}
+
+button {
+    background-color: pink;
+    padding: 1rem;
+    font-size: 1rem;
+    font-family: "oswaldRegular";
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #b72db0;
+    border-width: 0.2rem;
+}
+
+button a {
+    text-decoration: none;
+    color: #165688;
+} */
+
+        <!-- <div class="timeline">
+                <div class="timelineBox" id="timelineBox1">
+                    <div class="timelineBoxTop">
+                        <img src="img/placeholder.jpg" alt="">
+                    </div>
+                    <div class="timelineBoxBottom">
+                        <a href="timelinePage.html">leap into electronic typesetting, remaining essentially unchanged.
+                            It was popularised thanks
+                            to
+                            these sheets and more recently with desktop publishing software like Aldus PageMaker and
+                            Microsoft
+                            Word including versions of Lorem Ipsum.</a>
+                    </div>
+                </div>
+                <div class="timelineBox" id="timelineBox2">
+                    <div class="timelineBoxTop">
+                        <img src="img/placeholder.jpg" alt="">
+                    </div>
+                    <div class="timelineBoxBottom">
+                        <a href="timelinePage.html">leap into electronic typesetting, remaining essentially unchanged.
+                            It was popularised thanks
+                            to
+                            these sheets and more recently with desktop publishing software like Aldus PageMaker and
+                            Microsoft
+                            Word including versions of Lorem Ipsum.</a>
+                    </div>
+                </div>
+                <div class="timelineBox" id="timelineBox3">
+                    <div class="timelineBoxTop">
+                        <img src="img/placeholder.jpg" alt="">
+                    </div>
+                    <div class="timelineBoxBottom">
+                        <a href="timelinePage.html">leap into electronic typesetting, remaining essentially unchanged.
+                            It was popularised thanks
+                            to
+                            these sheets and more recently with desktop publishing software like Aldus PageMaker and
+                            Microsoft
+                            Word including versions of Lorem Ipsum.</a>
+                    </div>
+                </div>
+            </div> -->
+
+
+
+            <!-- <div class="mainItem">
+                <div class="mainItemLeft">
+                    <div class="mainItemText">
+                        <p>leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks
+                            to
+                            these sheets and more recently with desktop publishing software like Aldus PageMaker and
+                            Microsoft
+                            Word including versions of Lorem Ipsum.</p>
+                    </div>
+                    <div class="mainItemButton">
+                        <button><a href="mainItemPage.html">READ MORE</a></button>
+                    </div>
+                </div>
+
+                <div class="mainItemRight">
+                    <div class="mainItemImage">
+                        <img src="img/placeholder.jpg" alt="">
+                    </div>
+                </div>
+            </div> -->
